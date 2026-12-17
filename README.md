@@ -38,7 +38,7 @@
 | 🚀 Expand automation expertise with Playwright (Java) | 🟢 In Progress |  
 | 🧪 Build and refine Selenium (Java, TestNG, POM) test suites | 🟢 In Progress |  
 | 🔗 Deepen REST API testing with Postman and automation | 🟡 Ongoing |  
-| ⚙️ Learn CI/CD basics with GitHub Actions for automated test runs | 🟡 Learning |  
+| ⚙️ Learn CI/CD basics with GitHub Actions for automated test runs | 🟡 Ongoing |  
 | ☁️ Explore cloud testing and cloud-based test execution | 🟡 Learning |
 ---
 
