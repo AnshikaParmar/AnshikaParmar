@@ -8,7 +8,7 @@
 ---
 
 ### 💡 About Me  
-🎯 **Quality Analyst** with 1+ year in **Manual** and **Automation Testing** across web and mobile (Android/iOS)  
+🎯 **Quality Analyst** with 2 year in **Manual** and **Automation Testing** across web and mobile (Android/iOS)  
 💻 Skilled in **Selenium WebDriver (Java)**, **TestNG**, **Page Object Model (POM)**, **Maven**, and **Postman**  
 🧪 Experienced in **REST API Testing**, **Cross-Browser Testing (BrowserStack)**, and **Load Testing (JMeter)**  
 🤖 Use **AI tools (ChatGPT, Claude)** for test case drafting and documentation  
