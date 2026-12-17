@@ -50,9 +50,9 @@
 
 ---
 
-### 📄 Resume  
+### 📄 Resume
 <p align="left">
-  <a href="https://drive.google.com/file/d/1o8uUT_rTnwFMjCRRs1SdC5thISIQKBCx/view?usp=drive_link" target="_blank">
+  <a href="https://drive.google.com/file/d/1lHe_sR3wfEf8MpHWO_RTXwam8rODKRAv/view?usp=drive_link" target="_blank">
     <img src="https://img.shields.io/badge/📄%20View%20My%20Resume-blue?style=for-the-badge" alt="Resume">
   </a>
 </p>
